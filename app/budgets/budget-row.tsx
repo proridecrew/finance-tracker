@@ -6,7 +6,6 @@ import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { Loader2 } from "lucide-react"
-import { useToast } from "@/hooks/use-toast" // Optional, if you have toast set up, otherwise we skip
 
 export function BudgetRow({ 
   categoryId, 
@@ -27,7 +26,7 @@ export function BudgetRow({
   async function handleSave() {
     setIsLoading(true)
     await updateBudget(categoryId, Number(currentAmount))
-    setSavedAmount(currentAmount) // Update our "baseline" so button goes grey again
+    setSavedAmount(currentAmount) 
     setIsLoading(false)
   }
 
