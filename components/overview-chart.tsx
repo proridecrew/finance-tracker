@@ -21,7 +21,7 @@ export function OverviewChart({ data }: { data: any[] }) {
           tickFormatter={(value) => `RM${value}`}
         />
         <Tooltip 
-            formatter={(value: number) => [`RM ${value}`, undefined]}
+            formatter={(value: any) => [`RM ${value}`, undefined]}
             contentStyle={{ borderRadius: '8px' }}
         />
         <Bar dataKey="income" fill="#22c55e" radius={[4, 4, 0, 0]} name="Income" />
